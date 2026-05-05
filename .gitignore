@@ -1,0 +1,11 @@
+*.csv
+*.xls
+*.xlsx
+.Rhistory
+.RData
+.RDataTmp
+.Rproj.user/
+.Ruserdata
+.DS_Store
+*.Rproj
+.positai
